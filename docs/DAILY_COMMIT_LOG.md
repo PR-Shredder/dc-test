@@ -108,3 +108,4 @@ Automated, non-functional housekeeping entries.
 - 2027-01-01: check-in
 - 2027-01-01: check-in
 - 2027-01-01: check-in
+- 2027-01-01: routine note
