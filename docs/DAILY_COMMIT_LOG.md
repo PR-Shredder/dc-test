@@ -126,3 +126,4 @@ Automated, non-functional housekeeping entries.
 - 2027-01-01: log entry
 - 2027-01-01: log entry
 - 2027-01-01: log entry
+- 2027-01-01: check-in
