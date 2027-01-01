@@ -103,3 +103,4 @@ Automated, non-functional housekeeping entries.
 - 2026-12-31: check-in
 - 2026-12-31: housekeeping
 - 2027-01-01: check-in
+- 2027-01-01: housekeeping
